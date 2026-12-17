@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getPublicReport } from '@/lib/reports';
 
+export const dynamic = 'force-dynamic';
+
 function formatUSD(amount: number): string {
   return new Intl.NumberFormat('en-US', {
     style: 'currency',
